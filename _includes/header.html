@@ -1,0 +1,38 @@
+<header class="site-nav" role="banner">
+  <div class="content-wrapper content-wrapper--wide">
+    <a href="{{ '/' | relative_url }}" class="site-nav__name">Rafael Rosolem</a>
+
+    <button class="site-nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+
+    <nav>
+      <ul class="site-nav__links" role="list">
+        <li><a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About</a></li>
+        <li><a href="{{ '/research/' | relative_url }}" {% if page.url contains '/research' %}class="active"{% endif %}>Research</a></li>
+        <li><a href="{{ '/publications/' | relative_url }}" {% if page.url == '/publications/' %}class="active"{% endif %}>Publications</a></li>
+        <li><a href="{{ '/software/' | relative_url }}" {% if page.url == '/software/' %}class="active"{% endif %}>Software</a></li>
+        <li><a href="{{ '/opportunities/' | relative_url }}" {% if page.url == '/opportunities/' %}class="active"{% endif %}>Opportunities</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}" {% if page.url == '/contact/' %}class="active"{% endif %}>Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.querySelector('.site-nav__toggle');
+    const links = document.querySelector('.site-nav__links');
+    if (toggle && links) {
+      toggle.addEventListener('click', function() {
+        const isOpen = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', isOpen);
+      });
+    }
+  });
+</script>

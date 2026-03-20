@@ -1,0 +1,79 @@
+---
+layout: default
+---
+<!-- Hero -->
+<section class="home-hero">
+  <div class="content-wrapper">
+    <div class="home-hero__inner">
+      <img
+        src="{{ '/assets/images/headshot.jpg' | relative_url }}"
+        alt="Rafael Rosolem"
+        class="home-hero__photo"
+        width="180"
+        height="180"
+      >
+      <div class="home-hero__text">
+        <h1>{{ site.author.name }}</h1>
+        <p class="home-hero__affiliation">
+          {{ site.author.title }}<br>
+          {{ site.author.school }}<br>
+          {{ site.author.institution }}
+        </p>
+        <p class="home-hero__tagline">{{ site.tagline }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Research Themes -->
+<section class="home-section">
+  <div class="content-wrapper content-wrapper--wide">
+    <h2 class="home-section__title">Research Themes</h2>
+    <div class="theme-grid">
+      {% for theme in site.research %}
+      <div class="theme-card">
+        <h3 class="theme-card__title">
+          <a href="{{ theme.url | relative_url }}">{{ theme.title }}</a>
+        </h3>
+        <p class="theme-card__desc">{{ theme.summary }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Recent Highlights -->
+{% if page.highlights %}
+<section class="home-section">
+  <div class="content-wrapper">
+    <h2 class="home-section__title">Recent Highlights</h2>
+    <ul class="highlights-list">
+      {% for item in page.highlights %}
+      <li>
+        <span class="highlights-list__date">{{ item.date }}</span>
+        {{ item.text }}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<!-- Software -->
+<section class="home-section">
+  <div class="content-wrapper">
+    <h2 class="home-section__title">Open-Source Tools</h2>
+    <p>I develop and maintain open-source software for the cosmic-ray neutron sensing community, including data processing tools and forward operator models. <a href="{{ '/software/' | relative_url }}">View all tools &rarr;</a></p>
+  </div>
+</section>
+
+<!-- PhD CTA -->
+<section class="home-section">
+  <div class="content-wrapper">
+    <div class="cta-box">
+      <p><strong>Prospective PhD students:</strong> I welcome enquiries from researchers interested in soil moisture observation, land surface modelling, or climate impacts on water resources. <a href="{{ '/opportunities/' | relative_url }}">Learn about opportunities &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+{{ content }}

@@ -1,0 +1,13 @@
+<footer class="site-footer" role="contentinfo">
+  <div class="content-wrapper content-wrapper--wide">
+    <div class="site-footer__inner">
+      <p>&copy; {{ 'now' | date: '%Y' }} Rafael Rosolem · {{ site.author.institution }}</p>
+      <ul class="site-footer__profiles" role="list">
+        {% if site.author.scholar != "" %}<li><a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Google Scholar</a></li>{% endif %}
+        {% if site.author.orcid != "" %}<li><a href="https://orcid.org/{{ site.author.orcid }}">ORCID</a></li>{% endif %}
+        {% if site.author.github != "" %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
+        {% if site.author.researchgate != "" %}<li><a href="https://www.researchgate.net/profile/{{ site.author.researchgate }}">ResearchGate</a></li>{% endif %}
+      </ul>
+    </div>
+  </div>
+</footer>

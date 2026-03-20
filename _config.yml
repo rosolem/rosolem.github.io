@@ -1,0 +1,54 @@
+# Site settings
+title: Rafael Rosolem
+description: "Associate Professor in Water and Climate — University of Bristol"
+tagline: "I work at the intersection of environmental sensing, hydrological modelling, and climate science to improve how we monitor and manage water resources worldwide."
+url: "" # Set to https://username.github.io when deploying
+baseurl: "" # Set to /repo-name if not using user/org site
+
+# Author
+author:
+  name: Rafael Rosolem
+  title: Associate Professor in Water and Climate
+  institution: University of Bristol
+  school: School of Civil, Aerospace and Design Engineering
+  email: r.rosolem@bristol.ac.uk
+  orcid: "0000-0002-4914-692X"
+  scholar: "" # Google Scholar ID
+  github: "" # GitHub username
+  researchgate: "" # ResearchGate profile
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+
+# Collections
+collections:
+  research:
+    output: true
+    permalink: /research/:name/
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "research"
+    values:
+      layout: "theme"
+
+# Plugins (GitHub Pages compatible)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

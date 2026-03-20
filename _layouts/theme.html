@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<div class="content-wrapper">
+  <div class="page-header">
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}
+    <p class="page-header__subtitle">{{ page.summary }}</p>
+    {% endif %}
+  </div>
+
+  {{ content }}
+
+  {% if page.key_publications %}
+  <h2>Key Publications</h2>
+  {% for pub in page.key_publications %}
+  <div class="pub-entry">
+    <p class="pub-entry__title">{{ pub.title }}</p>
+    <p class="pub-entry__authors">{{ pub.authors }}</p>
+    <p class="pub-entry__venue">{{ pub.venue }}, {{ pub.year }}</p>
+    {% if pub.doi %}
+    <p class="pub-entry__links">
+      <a href="https://doi.org/{{ pub.doi }}">DOI</a>
+      {% if pub.open_access %}<a href="{{ pub.open_access }}">Open Access</a>{% endif %}
+    </p>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if page.projects %}
+  <h2>Projects</h2>
+  {% for project in page.projects %}
+  <h3>{{ project.name }}{% if project.acronym %} ({{ project.acronym }}){% endif %}</h3>
+  <p>{{ project.description }}</p>
+  <p class="pub-entry__venue">{{ project.funder }} · {{ project.dates }} · Partners: {{ project.partners }}</p>
+  {% endfor %}
+  {% endif %}
+
+  {% if page.collaborators %}
+  <h2>Key Collaborators</h2>
+  <p>{{ page.collaborators }}</p>
+  {% endif %}
+
+  <hr>
+  <p><a href="{{ '/research/' | relative_url }}">&larr; All research themes</a></p>
+</div>

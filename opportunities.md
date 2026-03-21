@@ -5,7 +5,7 @@ subtitle: Information for prospective PhD students and postdoctoral researchers.
 permalink: /opportunities/
 ---
 
-I welcome enquiries from prospective PhD students and postdoctoral researchers, particularly those interested in soil moisture observation, land surface modelling, or climate impacts on water resources in data-scarce regions.
+I welcome enquiries from prospective PhD students and postdoctoral researchers, particularly those interested in environmental observation, land surface modelling, or climate impacts on water resources in data-scarce regions.
 
 ## Research Areas for Supervision
 
@@ -20,7 +20,7 @@ Projects typically combine elements from more than one theme. I am especially in
 
 ## How to Apply
 
-If you are interested in pursuing a PhD with me, please send an email to [r.rosolem@bristol.ac.uk](mailto:r.rosolem@bristol.ac.uk) with:
+If you are interested in pursuing a PhD with me, please send an email to [rafael.rosolem@bristol.ac.uk](mailto:rafael.rosolem@bristol.ac.uk) with:
 
 - A brief description of your research interests and how they connect to my work
 - Your CV, including details of your academic background and any research experience
@@ -30,11 +30,10 @@ I will respond to all serious enquiries. Before writing, I encourage you to read
 
 ## Funding
 
-PhD funding at Bristol typically comes from one of the following sources:
+PhD funding at Bristol typically comes from application to one of the following sources:
 
 - **EPSRC Doctoral Landscape Awards (DLA)** — fully funded studentships for UK and international students
 - **China Scholarship Council (CSC)** — for Chinese nationals, covering fees and living costs
-- **Bristol-specific scholarships** — various university-level scholarships for international students
 - **Project-specific funding** — studentships attached to funded research grants (advertised when available)
 
 I am happy to discuss funding options and support strong candidates in applying to relevant schemes.

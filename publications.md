@@ -40,6 +40,6 @@ permalink: /publications/
 </div>
 -->
 
-<p><em>Publication list is being prepared. In the meantime, please visit my <a href="https://scholar.google.com/citations?user=SCHOLAR_ID">Google Scholar profile</a> for a complete record.</em></p>
+<p><em>Publication list is being prepared. In the meantime, please visit my <a href="https://scholar.google.com/citations?user=8av0wkUAAAAJ&hl=en">Google Scholar profile</a> for a complete record.</em></p>
 
 </div>

@@ -4,17 +4,17 @@ title: About
 permalink: /about/
 ---
 
-I am an Associate Professor in Water and Climate at the University of Bristol, where I lead research on environmental sensing, hydrological modelling, and climate impacts on water resources. My work focuses on advancing how we measure and model soil moisture — a deceptively simple variable that underpins drought prediction, flood forecasting, and agricultural water management worldwide.
+I am an Associate Professor in Water and Climate at the University of Bristol, where I lead research on environmental sensing, hydrological modelling, and climate impacts on water resources. My work focuses on advancing how we measure and model soil moisture, a deceptively simple variable that underpins drought prediction, flood forecasting, and agricultural water management worldwide.
 
 ## Background
 
-I grew up in Brazil, where I trained as a meteorologist and developed an early interest in how the land surface and atmosphere exchange water and energy — particularly in the Amazon basin. That curiosity took me to the University of Arizona, where I deepened my expertise in soil-vegetation-atmosphere interactions and was introduced to the then-emerging field of cosmic-ray neutron sensing — a technique that uses naturally occurring cosmic rays to measure soil moisture across landscape scales. It was a turning point: I found my way into the gap between what we need to know about soil water and what our instruments can actually tell us.
+I grew up in Brazil, where I trained as a meteorologist and developed an early interest in how the land surface and atmosphere exchange water and energy, particularly in the Amazon basin. That curiosity took me to the University of Arizona, where I deepened my expertise in soil-vegetation-atmosphere interactions and was introduced to the then-emerging field of cosmic-ray neutron sensing, a technique that uses naturally occurring cosmic rays to measure soil moisture across landscape scales. It was a turning point: I found my way into the gap between what we need to know about soil water and what our instruments can actually tell us.
 
 I moved to Bristol in 2013 and have been here since, building a research programme that spans four connected areas: developing and refining cosmic-ray neutron sensing technology, improving land surface and hydrological models with new observational data, understanding how climate change is reshaping water resources in vulnerable regions, and applying data science methods to environmental monitoring challenges.
 
 ## Collaboration
 
-This work is deeply collaborative. I partner with researchers and institutions across the UK, Germany, Brazil, Australia, China, Kenya, Ethiopia, Ireland, and the International Atomic Energy Agency. Recent projects have taken me from IoT-enabled soil moisture networks in Brazilian sugarcane fields to climate adaptation decision support for millions of people in the Horn of Africa drylands.
+My work is deeply collaborative. I partner with researchers and institutions across the UK, Germany, Brazil, Australia, China, Kenya, Ethiopia, Ireland, and the International Atomic Energy Agency at the United Nations. Recent projects have taken me from IoT-enabled soil moisture networks in Brazilian fields to climate adaptation decision support for millions of people in the Horn of Africa drylands.
 
 ## Roles and Service
 

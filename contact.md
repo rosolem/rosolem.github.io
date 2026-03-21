@@ -4,12 +4,12 @@ title: Contact
 permalink: /contact/
 ---
 
-I welcome enquiries about research collaboration, PhD supervision, speaking invitations, and media or advisory requests.
+I welcome enquiries about research collaboration, PhD supervision, speaking invitations, and advisory requests.
 
 <div class="contact-grid">
   <div class="contact-group">
     <h3>Email</h3>
-    <p><a href="mailto:r.rosolem@bristol.ac.uk">r.rosolem@bristol.ac.uk</a></p>
+    <p><a href="mailto:rafael.rosolem@bristol.ac.uk">rafael.rosolem@bristol.ac.uk</a></p>
 
     <h3>Office</h3>
     <p>
@@ -24,12 +24,9 @@ I welcome enquiries about research collaboration, PhD supervision, speaking invi
   <div class="contact-group">
     <h3>Profiles</h3>
     <ul>
-      <li><a href="https://scholar.google.com/citations?user=SCHOLAR_ID">Google Scholar</a></li>
+      <li><a href="https://scholar.google.com/citations?user=8av0wkUAAAAJ&hl=en">Google Scholar</a></li>
       <li><a href="https://orcid.org/0000-0002-4914-692X">ORCID</a></li>
-      <li><a href="https://github.com/USERNAME">GitHub</a></li>
-      <li><a href="https://www.researchgate.net/profile/PROFILE">ResearchGate</a></li>
       <li><a href="https://research-information.bris.ac.uk/en/persons/rafael-rosolem">University of Bristol Profile</a></li>
     </ul>
-    <!-- Replace SCHOLAR_ID, USERNAME, and PROFILE with your actual IDs -->
   </div>
 </div>
